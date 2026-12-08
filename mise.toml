@@ -1,0 +1,7 @@
+# Tools pinned to exact versions, so this machine and CI run the same ones.
+# Python itself comes from uv, which reads .python-version.
+[tools]
+just = "1.58.0"
+# yt-dlp runs YouTube's player JavaScript with it to get download links.
+node = "24.19.0"
+uv = "0.13.9"
